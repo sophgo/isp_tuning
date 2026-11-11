@@ -1,0 +1,7 @@
+*.tar.gz
+cv190x/**/*.h
+cv190x/**/*.c
+tmp/
+
+pqjson2ccode_test
+code_test/
