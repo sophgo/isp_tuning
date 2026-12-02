@@ -26759,7 +26759,31 @@
                                 0,
                                 255
                             ],
-                            "TYPE": "CVI_U8"
+                            "TYPE": "CVI_U8",
+                            "COUNT": 21,
+                            "TITLE_H": [
+                                "LV-5",
+                                "LV-4",
+                                "LV-3",
+                                "LV-2",
+                                "LV-1",
+                                "LV0",
+                                "LV1",
+                                "LV2",
+                                "LV3",
+                                "LV4",
+                                "LV5",
+                                "LV6",
+                                "LV7",
+                                "LV8",
+                                "LV9",
+                                "LV10",
+                                "LV11",
+                                "LV12",
+                                "LV13",
+                                "LV14",
+                                "LV15"
+                            ]
                         },
                         {
                             "ACCESS": "RW",
@@ -26772,7 +26796,31 @@
                                 0,
                                 255
                             ],
-                            "TYPE": "CVI_U8"
+                            "TYPE": "CVI_U8",
+                            "COUNT": 21,
+                            "TITLE_H": [
+                                "LV-5",
+                                "LV-4",
+                                "LV-3",
+                                "LV-2",
+                                "LV-1",
+                                "LV0",
+                                "LV1",
+                                "LV2",
+                                "LV3",
+                                "LV4",
+                                "LV5",
+                                "LV6",
+                                "LV7",
+                                "LV8",
+                                "LV9",
+                                "LV10",
+                                "LV11",
+                                "LV12",
+                                "LV13",
+                                "LV14",
+                                "LV15"
+                            ]
                         },
                         {
                             "ACCESS": "RW",
@@ -26785,7 +26833,31 @@
                                 0,
                                 255
                             ],
-                            "TYPE": "CVI_U8"
+                            "TYPE": "CVI_U8",
+                            "COUNT": 21,
+                            "TITLE_H": [
+                                "LV-5",
+                                "LV-4",
+                                "LV-3",
+                                "LV-2",
+                                "LV-1",
+                                "LV0",
+                                "LV1",
+                                "LV2",
+                                "LV3",
+                                "LV4",
+                                "LV5",
+                                "LV6",
+                                "LV7",
+                                "LV8",
+                                "LV9",
+                                "LV10",
+                                "LV11",
+                                "LV12",
+                                "LV13",
+                                "LV14",
+                                "LV15"
+                            ]
                         },
                         {
                             "ACCESS": "RW",
@@ -26798,7 +26870,31 @@
                                 0,
                                 255
                             ],
-                            "TYPE": "CVI_U8"
+                            "TYPE": "CVI_U8",
+                            "COUNT": 21,
+                            "TITLE_H": [
+                                "LV-5",
+                                "LV-4",
+                                "LV-3",
+                                "LV-2",
+                                "LV-1",
+                                "LV0",
+                                "LV1",
+                                "LV2",
+                                "LV3",
+                                "LV4",
+                                "LV5",
+                                "LV6",
+                                "LV7",
+                                "LV8",
+                                "LV9",
+                                "LV10",
+                                "LV11",
+                                "LV12",
+                                "LV13",
+                                "LV14",
+                                "LV15"
+                            ]
                         },
                         {
                             "ACCESS": "RW",
@@ -26824,7 +26920,31 @@
                                 1,
                                 1000
                             ],
-                            "TYPE": "CVI_U16"
+                            "TYPE": "CVI_U16",
+                            "COUNT": 21,
+                            "TITLE_H": [
+                                "LV-5",
+                                "LV-4",
+                                "LV-3",
+                                "LV-2",
+                                "LV-1",
+                                "LV0",
+                                "LV1",
+                                "LV2",
+                                "LV3",
+                                "LV4",
+                                "LV5",
+                                "LV6",
+                                "LV7",
+                                "LV8",
+                                "LV9",
+                                "LV10",
+                                "LV11",
+                                "LV12",
+                                "LV13",
+                                "LV14",
+                                "LV15"
+                            ]
                         },
                         {
                             "ACCESS": "RW",
@@ -65206,7 +65326,29 @@
                 },
                 {
                     "PATH": "ISP_EXPOSURE_ATTR_S.stAuto.u16AEStrategyThr",
-                    "VALUE": 1
+                    "VALUE": [
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1
+                    ]
                 },
                 {
                     "PATH": "ISP_EXPOSURE_ATTR_S.stAuto.u16BlackSpeedBias",
@@ -65246,19 +65388,107 @@
                 },
                 {
                     "PATH": "ISP_EXPOSURE_ATTR_S.stAuto.u8HighLightBufLumaThr",
-                    "VALUE": 176
+                    "VALUE": [
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176,
+                        176
+                    ]
                 },
                 {
                     "PATH": "ISP_EXPOSURE_ATTR_S.stAuto.u8HighLightLumaThr",
-                    "VALUE": 224
+                    "VALUE": [
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224,
+                        224
+                    ]
                 },
                 {
                     "PATH": "ISP_EXPOSURE_ATTR_S.stAuto.u8LowLightBufLumaThr",
-                    "VALUE": 48
+                    "VALUE": [
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48,
+                        48
+                    ]
                 },
                 {
                     "PATH": "ISP_EXPOSURE_ATTR_S.stAuto.u8LowLightLumaThr",
-                    "VALUE": 16
+                    "VALUE": [
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16,
+                        16
+                    ]
                 },
                 {
                     "PATH": "ISP_EXPOSURE_ATTR_S.stAuto.u8MaxHistOffset",
